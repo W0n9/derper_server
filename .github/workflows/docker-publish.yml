@@ -75,7 +75,7 @@ jobs:
             TAILSCALE_VERSION=${{ steps.versions.outputs.tailscale }}
 
   build-on-arm64:
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-26.04-arm
     permissions:
       contents: read
       packages: write
